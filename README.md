@@ -1,5 +1,9 @@
 # sepELF
 
+<!-- badges: start -->
+[![R-CMD-check](https://github.com/Alenlov/sepELF/actions/workflows/R-CMD-check.yaml/badge.svg)](https://github.com/Alenlov/sepELF/actions/workflows/R-CMD-check.yaml)
+<!-- badges: end -->
+
 Ridge-regularized estimation of separable (Kronecker-structured) covariance
 matrices `Psi %x% Sigma` under the entropy loss.
 
