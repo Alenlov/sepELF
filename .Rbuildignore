@@ -1,0 +1,9 @@
+^.*\.Rproj$
+^\.Rproj\.user$
+^README\.Rmd$
+^REVIEW\.md$
+^LICENSE\.md$
+^review2\.md$
+^.*\.Rcheck$
+^.*\.tar\.gz$
+^\.gitignore$

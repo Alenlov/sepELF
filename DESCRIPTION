@@ -1,0 +1,28 @@
+Package: sepELF
+Type: Package
+Title: Regularized Separable Covariance Estimation under Entropy Loss
+Version: 0.0.0.9000
+Authors@R: c(
+    person("Johan", "Alenlov", email = "johan.alenlov@liu.se",
+           role = c("aut", "cre")))
+Description: Estimators of Kronecker-structured (separable) covariance
+    matrices Psi %x% Sigma that minimize a ridge-regularized entropy loss
+    with respect to the sample covariance matrix. Supports identity,
+    compound symmetry (CS), first-order autoregressive (AR(1)) and
+    unstructured Psi by gradient descent on the regularized loss (closed
+    form for identity Psi), as well as joint selection of the ridge
+    parameter through a penalty function.
+License: MIT + file LICENSE
+Encoding: UTF-8
+URL: https://github.com/Alenlov/sepELF
+BugReports: https://github.com/Alenlov/sepELF/issues
+Roxygen: list(markdown = TRUE)
+Imports:
+    Matrix,
+    methods,
+    stats
+Suggests:
+    MASS,
+    testthat (>= 3.0.0)
+Config/testthat/edition: 3
+Config/roxygen2/version: 8.1.0
